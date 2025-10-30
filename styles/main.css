@@ -1,0 +1,100 @@
+:root {
+    --accent-color: #800000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3, p, ul {
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+}
+
+ul {
+    margin-left: 2em;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    width: 80%;
+    margin: 0 auto;
+    border: 2px solid var(--accent-color);
+    background-color: #fff;
+}
+
+header {
+    border-bottom: 2px solid var(--accent-color);
+    background: linear-gradient(30deg, #f6bb73 0%, white 30%, white 65%, #f6bb73 100%);
+    overflow: auto;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+}
+
+header img {
+    float: left;
+    margin: 0.75em 1em;
+}
+
+header h2 {
+    font-size: 170%;
+}
+
+header h3 {
+    font-size: 130%;
+    font-style: italic;
+}
+
+main h1 {
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
+}
+
+main {
+    clear: left;
+    padding: 0 1em 1em 1em;
+}
+
+footer {
+    background-color: var(--accent-color);
+}
+
+footer p {
+    color: #fff;
+    text-align: center;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+blockquote {
+    font-style: italic;
+    padding-left: 2em;
+    margin-left: 1em;
+    margin-right: 1em;
+}
+
+main img {
+    border: 4px double var(--accent-color);
+    border-radius: 10px;
+    display: inline-block;
+    margin: 0.5em 0;
+}
+
+a:hover,
+a:focus {
+    font-style: italic;
+    color: var(--accent-color);
+}
+
+h1 { font-size: 150%; }
+h2 { font-size: 130%; color: var(--accent-color); }
+h3 { font-size: 105%; }
+
+.large {
+    font-size: 125%;
+}
